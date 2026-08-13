@@ -149,15 +149,8 @@ export default function App() {
     if (blob) {
       const file = new File([blob], 'hhgoa_builder_card.png', { type: 'image/png' });
       const shareData = { title: 'HH Goa 2026', text: `I'm locking in as a ${title || 'Builder'} at HH Goa! #FrameInGoa`, files: [file] };
-      
-      // Native Mobile Share
-      if (navigator.canShare && navigator.canShare({ files: [file] })) {
-        await navigator.share(shareData);
-        setIsProcessing(false);
-        return;
-      }
-
-      // Desktop / Web Fallback (ImgBB Upload -> Vercel Serverless Function -> Twitter Intent)
+      // Bypass the OS Native Share Sheet to go directly to X (Twitter)
+      // (ImgBB Upload -> Vercel Serverless Function -> Twitter Intent)
       const apiKey = import.meta.env.VITE_IMGBB_API_KEY;
       if (apiKey) {
         try {
