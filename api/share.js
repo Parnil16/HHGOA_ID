@@ -24,7 +24,6 @@ export default function handler(req, res) {
 
       <!-- Open Graph / Facebook / Discord -->
       <meta property="og:type" content="website">
-      <meta property="og:url" content="https://hhgoa.com/">
       <meta property="og:title" content="HH Goa 2026 - ${builderTitle} Pass">
       <meta property="og:description" content="I'm locking in as a ${builderTitle} at Hacker House Goa 2026! #FrameInGoa">
       <meta property="og:image" content="${imageUrl}">
@@ -32,11 +31,10 @@ export default function handler(req, res) {
       <meta property="og:image:height" content="1350">
 
       <!-- Twitter -->
-      <meta property="twitter:card" content="summary_large_image">
-      <meta property="twitter:url" content="https://hhgoa.com/">
-      <meta property="twitter:title" content="HH Goa 2026 - ${builderTitle} Pass">
-      <meta property="twitter:description" content="I'm locking in as a ${builderTitle} at Hacker House Goa 2026! #FrameInGoa">
-      <meta property="twitter:image" content="${imageUrl}">
+      <meta name="twitter:card" content="summary_large_image">
+      <meta name="twitter:title" content="HH Goa 2026 - ${builderTitle} Pass">
+      <meta name="twitter:description" content="I'm locking in as a ${builderTitle} at Hacker House Goa 2026! #FrameInGoa">
+      <meta name="twitter:image" content="${imageUrl}">
 
       <script>
         // Instantly redirect actual human visitors to the main application
