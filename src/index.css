@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-hh-orange: #FF5A00;
+  --color-hh-blue: #0033FF;
+  --color-hh-light-blue: #00B4FF;
+  --color-hh-sand: #F5F0E6;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--color-hh-sand);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
