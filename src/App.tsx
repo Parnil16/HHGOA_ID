@@ -162,10 +162,8 @@ export default function App() {
           const data = await response.json();
           if (data.success) {
             const imgUrl = data.data.url;
-            // The production URL of the deployed Vercel app
-            const appUrl = window.location.origin;
-            const shareUrl = `${appUrl}/api/share?img=${encodeURIComponent(imgUrl)}&title=${encodeURIComponent(title || 'Builder')}`;
-            const tweetText = `I'm locking in as a ${title || 'Builder'} at HH Goa! #FrameInGoa\n\n${shareUrl}`;
+            // Provide the direct, clean image URL. Twitter will automatically generate an image preview for it when posted.
+            const tweetText = `I'm locking in as a ${title || 'Builder'} at HH Goa! #FrameInGoa\n\n${imgUrl}`;
             window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(tweetText)}`, '_blank');
             setIsProcessing(false);
             return;
